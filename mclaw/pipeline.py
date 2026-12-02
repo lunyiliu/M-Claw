@@ -55,6 +55,11 @@ class Synthesis:
         self.planner_queries = planner_queries
         self.role_settings = role_settings
         self.seeds = {f"seed-{i}": item for i, item in enumerate(seeds, 1)}
+        self.seed_catalog = {}
+        if len(self.seeds) <= 64:
+            for identifier, seed in self.seeds.items():
+                task = " ".join(seed["instruction"].split())
+                self.seed_catalog[identifier] = task if len(task) <= 160 else task[:159] + "…"
         self.references = {f"ref-{i}": item for i, item in enumerate(references, 1)}
         self.examples = {}
         self.retained = set()
@@ -101,8 +106,8 @@ class Synthesis:
         for _ in range(self.planner_queries + 1):
             proposed = self.call("planner", {
                 "targets": self.targets, "counts": self.counts(), "domain_counts": coverage,
-                "taxonomy": self.domains, "seed_ids": list(self.seeds),
-                "seed_preview": self.query({"collection": "seeds", "limit": 3})["items"],
+                "taxonomy": self.domains, "seed_count": len(self.seeds),
+                "seed_catalog": self.seed_catalog,
                 "references": [
                     {"id": key, "title": row.get("title"), "subject_culture": row.get("subject_culture")}
                     for key, row in self.references.items()
