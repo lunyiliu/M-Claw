@@ -1,0 +1,1167 @@
+{
+  "哲学/宗教-西方哲学": {
+    "parent": "哲学/宗教",
+    "parent_en": "Philosophy/Religion",
+    "label_en": "World Philosophy"
+  },
+  "哲学/宗教-东方哲学": {
+    "parent": "哲学/宗教",
+    "parent_en": "Philosophy/Religion",
+    "label_en": "Asian Philosophy"
+  },
+  "哲学/宗教-其他哲学": {
+    "parent": "哲学/宗教",
+    "parent_en": "Philosophy/Religion",
+    "label_en": "Other Philosophy"
+  },
+  "哲学/宗教-宗教": {
+    "parent": "哲学/宗教",
+    "parent_en": "Philosophy/Religion",
+    "label_en": "Religion"
+  },
+  "语言/文学-语言/文字": {
+    "parent": "语言/文学",
+    "parent_en": "Linguistics/Literature",
+    "label_en": "Linguistics"
+  },
+  "语言/文学-文学": {
+    "parent": "语言/文学",
+    "parent_en": "Linguistics/Literature",
+    "label_en": "Literature"
+  },
+  "艺术类-艺术大纲": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Arts in general"
+  },
+  "艺术类-视觉艺术": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Visual arts"
+  },
+  "艺术类-建筑": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Architecture"
+  },
+  "艺术类-雕塑": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Sculpture"
+  },
+  "艺术类-绘画/设计/插图": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Drawing/Design/Illustration"
+  },
+  "艺术类-油画": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Painting"
+  },
+  "艺术类-书面媒体": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Print media"
+  },
+  "艺术类-装饰艺术": {
+    "parent": "艺术类",
+    "parent_en": "Arts",
+    "label_en": "Decorative arts"
+  },
+  "政治": {
+    "parent": "政治",
+    "parent_en": "Politics"
+  },
+  "法律法规-宪法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Constitution"
+  },
+  "法律法规-行政法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Administrative Law"
+  },
+  "法律法规-经济法/财政法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Economic Law/Financial Law"
+  },
+  "法律法规-民法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Civil Law"
+  },
+  "法律法规-刑法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Criminal Law"
+  },
+  "法律法规-诉讼法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Procedural Law"
+  },
+  "法律法规-司法鉴定/司法鉴定学": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Judicial Appraisal/Judicial Science"
+  },
+  "法律法规-犯罪学": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Criminology"
+  },
+  "法律法规-刑事侦查学": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Criminal Investigation"
+  },
+  "法律法规-法医学": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Forensic Medicine"
+  },
+  "法律法规-司法制度": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Judicial System"
+  },
+  "法律法规-国际法": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "International Law"
+  },
+  "法律法规-政府公告/通知": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations",
+    "label_en": "Government Announcements/Notices"
+  },
+  "法律法规-其他法律法规": {
+    "parent": "法律法规",
+    "parent_en": "Laws/Regulations"
+  },
+  "军事-军事理论": {
+    "parent": "军事",
+    "parent_en": "Military",
+    "label_en": "Military Theory"
+  },
+  "军事-军事技术/军事装备": {
+    "parent": "军事",
+    "parent_en": "Military",
+    "label_en": "Military Technology/Equipment"
+  },
+  "军事-军事军情": {
+    "parent": "军事",
+    "parent_en": "Military",
+    "label_en": "Military Intelligence"
+  },
+  "军事-军事历史": {
+    "parent": "军事",
+    "parent_en": "Military",
+    "label_en": "Military History"
+  },
+  "经济/金融-经济学": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Economic Theory"
+  },
+  "经济/金融-宏观经济": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Macroeconomics"
+  },
+  "经济/金融-产业经济": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Industrial Economics"
+  },
+  "经济/金融-企业经营": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Business Management"
+  },
+  "经济/金融-会计学": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Accounting"
+  },
+  "经济/金融-审计学": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Auditing"
+  },
+  "经济/金融-财政": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Public Finance"
+  },
+  "经济/金融-货币金融/银行": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Monetary Finance/Banking"
+  },
+  "经济/金融-资本市场(证券/公募/私募/期货/资本投资)": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Capital Markets (Securities/Public/Private/Derivatives/Capital Investment)"
+  },
+  "经济/金融-保险业": {
+    "parent": "经济/金融",
+    "parent_en": "Economy/Finance",
+    "label_en": "Insurance Industry"
+  },
+  "历史/地理-中国古代史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Ancient Chinese History"
+  },
+  "历史/地理-中国近现代史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Modern Chinese History"
+  },
+  "历史/地理-史学理论": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Historiography"
+  },
+  "历史/地理-世界史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "World History"
+  },
+  "历史/地理-亚洲史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Asian History"
+  },
+  "历史/地理-非洲史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "African History"
+  },
+  "历史/地理-欧洲史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "European History"
+  },
+  "历史/地理-大洋州史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Oceanian History"
+  },
+  "历史/地理-美洲史": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "American History"
+  },
+  "历史/地理-传记": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Biography"
+  },
+  "历史/地理-文物考古": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Cultural Relics and Archaeology"
+  },
+  "历史/地理-地理": {
+    "parent": "历史/地理",
+    "parent_en": "History/Geography",
+    "label_en": "Geography"
+  },
+  "数理科学和化学-数学": {
+    "parent": "数理科学和化学",
+    "parent_en": "Mathematics and Chemistry",
+    "label_en": "Mathematics"
+  },
+  "数理科学和化学-物理": {
+    "parent": "数理科学和化学",
+    "parent_en": "Mathematics and Chemistry",
+    "label_en": "Physics"
+  },
+  "数理科学和化学-化学": {
+    "parent": "数理科学和化学",
+    "parent_en": "Mathematics and Chemistry",
+    "label_en": "Chemistry"
+  },
+  "数理科学和化学-力学": {
+    "parent": "数理科学和化学",
+    "parent_en": "Mathematics and Chemistry",
+    "label_en": "Mechanics"
+  },
+  "医药/医疗-预防医学、卫生学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Preventive Medicine and Hygiene"
+  },
+  "医药/医疗-基础医学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Basic Medicine"
+  },
+  "医药/医疗-临床医学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Clinical Medicine"
+  },
+  "医药/医疗-内科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Internal Medicine"
+  },
+  "医药/医疗-外科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Surgery"
+  },
+  "医药/医疗-妇产科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Obstetrics and Gynecology"
+  },
+  "医药/医疗-儿科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Pediatrics"
+  },
+  "医药/医疗-肿瘤学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Oncology"
+  },
+  "医药/医疗-神经病学与精神病学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Neurology and Psychiatry"
+  },
+  "医药/医疗-皮肤病学与性病学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Dermatology and Venereology"
+  },
+  "医药/医疗-耳鼻咽喉科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Otolaryngology"
+  },
+  "医药/医疗-眼科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Ophthalmology"
+  },
+  "医药/医疗-口腔科学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Dentistry"
+  },
+  "医药/医疗-外国民族医学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Foreign Ethnic Medicine"
+  },
+  "医药/医疗-特种医学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Special Medicine"
+  },
+  "医药/医疗-中国医学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Chinese Medicine"
+  },
+  "医药/医疗-药学": {
+    "parent": "医药/医疗",
+    "parent_en": "Medicine/Healthcare",
+    "label_en": "Pharmacy"
+  },
+  "天文学/地球科学/航空/航天技术-天文学": {
+    "parent": "天文学/地球科学/航空/航天技术",
+    "parent_en": "Astronomy/Earth Sciences/Aviation Technology/Aerospace Technology",
+    "label_en": "Astronomy"
+  },
+  "天文学/地球科学/航空/航天技术-地球科学": {
+    "parent": "天文学/地球科学/航空/航天技术",
+    "parent_en": "Astronomy/Earth Sciences/Aviation Technology/Aerospace Technology",
+    "label_en": "Earth Sciences"
+  },
+  "天文学/地球科学/航空/航天技术-航空、航天科学技术": {
+    "parent": "天文学/地球科学/航空/航天技术",
+    "parent_en": "Astronomy/Earth Sciences/Aviation Technology/Aerospace Technology",
+    "label_en": "Aviation Technology/Aerospace Technology"
+  },
+  "生物学/动物学-普通生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "General Biology"
+  },
+  "生物学/动物学-生物数学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Biomathematics"
+  },
+  "生物学/动物学-生物物理学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Biophysics"
+  },
+  "生物学/动物学-生物力学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Biomechanics"
+  },
+  "生物学/动物学-生物化学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Biochemistry"
+  },
+  "生物学/动物学-细胞生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Cell Biology"
+  },
+  "生物学/动物学-免疫学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Immunology"
+  },
+  "生物学/动物学-生理学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Physiology"
+  },
+  "生物学/动物学-发育生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Developmental Biology"
+  },
+  "生物学/动物学-古生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Paleontology"
+  },
+  "生物学/动物学-遗传学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Genetics"
+  },
+  "生物学/动物学-放射生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Radiobiology"
+  },
+  "生物学/动物学-分子生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Molecular Biology"
+  },
+  "生物学/动物学-专题生物学研究": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Specialized Biological Studies"
+  },
+  "生物学/动物学-生物进化论": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Theory of Biological Evolution"
+  },
+  "生物学/动物学-生态学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Ecology"
+  },
+  "生物学/动物学-神经生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Neurobiology"
+  },
+  "生物学/动物学-植物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Botany"
+  },
+  "生物学/动物学-昆虫学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Entomology"
+  },
+  "生物学/动物学-动物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Zoology"
+  },
+  "生物学/动物学-微生物学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Microbiology"
+  },
+  "生物学/动物学-病毒学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Virology"
+  },
+  "生物学/动物学-人类学": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Anthropology"
+  },
+  "生物学/动物学-生物学其他学科": {
+    "parent": "生物学/动物学",
+    "parent_en": "Biology/Zoology",
+    "label_en": "Other Biological Disciplines"
+  },
+  "其他自然科学": {
+    "parent": "其他自然科学",
+    "parent_en": "Other Natural Sciences"
+  },
+  "其他人文社会科学": {
+    "parent": "其他人文社会科学",
+    "parent_en": "Other Humanities and Social Sciences"
+  },
+  "农业-农业": {
+    "parent": "农业",
+    "parent_en": "Agriculture",
+    "label_en": "Agriculture"
+  },
+  "农业-林业": {
+    "parent": "农业",
+    "parent_en": "Agriculture",
+    "label_en": "Forestry"
+  },
+  "农业-畜牧业": {
+    "parent": "农业",
+    "parent_en": "Agriculture",
+    "label_en": "Animal Husbandry"
+  },
+  "农业-渔业": {
+    "parent": "农业",
+    "parent_en": "Agriculture",
+    "label_en": "Fishery"
+  },
+  "工业-工程技术": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Engineering Technology"
+  },
+  "工业-工业设备": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Industrial Equipment"
+  },
+  "工业-数码/家电": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Digital/Home Appliances"
+  },
+  "工业-纺织服装业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Textile and Clothing"
+  },
+  "工业-化工业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Chemical Industry"
+  },
+  "工业-金属加工": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Metal Processing"
+  },
+  "工业-非金属矿物加工": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Metal Mineral Processing"
+  },
+  "工业-木材及各类植物材料制品业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Wood and Plant Material Products"
+  },
+  "工业-家具制造业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Furniture Manufacturing"
+  },
+  "工业-汽车制造业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Automobile Manufacturing"
+  },
+  "工业-文教娱乐用品制造": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Cultural and Recreational Goods Manufacturing"
+  },
+  "工业-设备制造": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Equipment Manufacturing"
+  },
+  "工业-土木与建筑": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Civil Engineering and Construction"
+  },
+  "工业-食品加工与制造": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Food Processing and Manufacturing"
+  },
+  "工业-烟草制品业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Tobacco Products"
+  },
+  "工业-医药制造业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Pharmaceutical Manufacturing"
+  },
+  "工业-造纸与印刷": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Paper and Printing"
+  },
+  "工业-废弃资源综合利用业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Comprehensive Resource Recovery Industry"
+  },
+  "工业-矿业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Mining"
+  },
+  "工业-信息与电子行业": {
+    "parent": "工业",
+    "parent_en": "Industry",
+    "label_en": "Information and Electronics Industry"
+  },
+  "编程/IT-IT技术": {
+    "parent": "编程/IT",
+    "parent_en": "Programming/IT",
+    "label_en": "IT Technology"
+  },
+  "编程/IT-互联网": {
+    "parent": "编程/IT",
+    "parent_en": "Programming/IT",
+    "label_en": "Internet"
+  },
+  "编程/IT-区块链": {
+    "parent": "编程/IT",
+    "parent_en": "Programming/IT",
+    "label_en": "Blockchain"
+  },
+  "编程/IT-通信": {
+    "parent": "编程/IT",
+    "parent_en": "Programming/IT",
+    "label_en": "Communication Technology"
+  },
+  "编程/IT-人工智能": {
+    "parent": "编程/IT",
+    "parent_en": "Programming/IT",
+    "label_en": "Artificial Intelligence"
+  },
+  "娱乐-明星": {
+    "parent": "娱乐",
+    "parent_en": "Entertainment",
+    "label_en": "Celebrity"
+  },
+  "娱乐-影视": {
+    "parent": "娱乐",
+    "parent_en": "Entertainment",
+    "label_en": "Film/Television"
+  },
+  "娱乐-综艺": {
+    "parent": "娱乐",
+    "parent_en": "Entertainment",
+    "label_en": "Variety Shows"
+  },
+  "娱乐-音乐": {
+    "parent": "娱乐",
+    "parent_en": "Entertainment",
+    "label_en": "Music"
+  },
+  "娱乐-艺术节目": {
+    "parent": "娱乐",
+    "parent_en": "Entertainment",
+    "label_en": "Art Programs"
+  },
+  "娱乐-动漫": {
+    "parent": "娱乐",
+    "parent_en": "Entertainment",
+    "label_en": "Anime"
+  },
+  "游戏-游戏": {
+    "parent": "游戏",
+    "parent_en": "Games",
+    "label_en": "Games"
+  },
+  "体育类-篮球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Basketball"
+  },
+  "体育类-足球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Football"
+  },
+  "体育类-赛车": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Motorsports"
+  },
+  "体育类-网球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Tennis"
+  },
+  "体育类-羽毛球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Badminton"
+  },
+  "体育类-游泳": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Swimming"
+  },
+  "体育类-跳水": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Diving"
+  },
+  "体育类-乒乓球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Table Tennis"
+  },
+  "体育类-棒球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Baseball"
+  },
+  "体育类-排球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Volleyball"
+  },
+  "体育类-田径": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Athletics"
+  },
+  "体育类-武术搏击": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Martial Arts and Combat"
+  },
+  "体育类-高尔夫": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Golf"
+  },
+  "体育类-冰雪运动": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Snow Sports"
+  },
+  "体育类-橄榄球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Rugby"
+  },
+  "体育类-台球": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Billiards"
+  },
+  "体育类-棋牌": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Board Games"
+  },
+  "体育类-体操": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Gymnastics"
+  },
+  "体育类-自行车": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Cycling"
+  },
+  "体育类-极限运动": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Extreme Sports"
+  },
+  "体育类-射击": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Shooting"
+  },
+  "体育类-击剑": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Fencing"
+  },
+  "体育类-铁人三项": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Triathlon"
+  },
+  "体育类-户外运动": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Outdoor Sports"
+  },
+  "体育类-体育花边": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "Sports Gossip"
+  },
+  "体育类-综合体育": {
+    "parent": "体育类",
+    "parent_en": "Sports",
+    "label_en": "General Sports"
+  },
+  "建筑/房地产-房产市场": {
+    "parent": "建筑/房地产",
+    "parent_en": "Architecture/Real Estate",
+    "label_en": "Real Estate Market"
+  },
+  "建筑/房地产-租赁中介": {
+    "parent": "建筑/房地产",
+    "parent_en": "Architecture/Real Estate",
+    "label_en": "Rental Brokers"
+  },
+  "建筑/房地产-商业地产": {
+    "parent": "建筑/房地产",
+    "parent_en": "Architecture/Real Estate",
+    "label_en": "Commercial Real Estate"
+  },
+  "汽车-汽车销售": {
+    "parent": "汽车",
+    "parent_en": "Automobile",
+    "label_en": "Auto Sales"
+  },
+  "汽车-评测试驾": {
+    "parent": "汽车",
+    "parent_en": "Automobile",
+    "label_en": "Reviews and Test Drives"
+  },
+  "汽车-保养改装": {
+    "parent": "汽车",
+    "parent_en": "Automobile",
+    "label_en": "Maintenance and Modification"
+  },
+  "汽车-开车技巧": {
+    "parent": "汽车",
+    "parent_en": "Automobile",
+    "label_en": "Driving Skills"
+  },
+  "汽车-行业产业": {
+    "parent": "汽车",
+    "parent_en": "Automobile",
+    "label_en": "Industry and Trade"
+  },
+  "汽车-汽车技术发展": {
+    "parent": "汽车",
+    "parent_en": "Automobile",
+    "label_en": "Auto Technology Development"
+  },
+  "交通/航空/运输": {
+    "parent": "交通/航空/运输",
+    "parent_en": "Traffic/Aviation/Transportation"
+  },
+  "健康-疾病预防": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Disease Prevention"
+  },
+  "健康-养生": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Wellness"
+  },
+  "健康-心理健康": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Mental Health"
+  },
+  "健康-护肤护发": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Skin and Hair Care"
+  },
+  "健康-两性知识": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Sexual Knowledge"
+  },
+  "健康-男性健康": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Male Health"
+  },
+  "健康-女性健康": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Female Health"
+  },
+  "健康-老年人健康": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Elderly Health"
+  },
+  "健康-生活健康科普": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Health Science Popularization"
+  },
+  "健康-儿童健康": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Child Health"
+  },
+  "健康-健康产业": {
+    "parent": "健康",
+    "parent_en": "Health",
+    "label_en": "Health Industry"
+  },
+  "动物/宠物-宠物狗": {
+    "parent": "动物/宠物",
+    "parent_en": "Animals/Pets",
+    "label_en": "Pet Dogs"
+  },
+  "动物/宠物-宠物猫": {
+    "parent": "动物/宠物",
+    "parent_en": "Animals/Pets",
+    "label_en": "Pet Cats"
+  },
+  "动物/宠物-其他宠物": {
+    "parent": "动物/宠物",
+    "parent_en": "Animals/Pets",
+    "label_en": "Other Pets"
+  },
+  "动物/宠物-宠物知识": {
+    "parent": "动物/宠物",
+    "parent_en": "Animals/Pets",
+    "label_en": "Pet Knowledge"
+  },
+  "购物": {
+    "parent": "购物",
+    "parent_en": "Shopping"
+  },
+  "美食与烹饪-烹饪技巧与食材": {
+    "parent": "美食与烹饪",
+    "parent_en": "Food and Cooking",
+    "label_en": "Cooking Techniques & Ingredients"
+  },
+  "美食与烹饪-食物/饮品/酒水": {
+    "parent": "美食与烹饪",
+    "parent_en": "Food and Cooking",
+    "label_en": "Food and Beverages"
+  },
+  "时尚潮流-时尚穿搭": {
+    "parent": "时尚潮流",
+    "parent_en": "Fashion Trends",
+    "label_en": "Fashionable Wear"
+  },
+  "时尚潮流-美容": {
+    "parent": "时尚潮流",
+    "parent_en": "Fashion Trends",
+    "label_en": "Beauty"
+  },
+  "时尚潮流-健身": {
+    "parent": "时尚潮流",
+    "parent_en": "Fashion Trends",
+    "label_en": "Fitness"
+  },
+  "生活-旅游": {
+    "parent": "生活",
+    "parent_en": "Life",
+    "label_en": "Travelling"
+  },
+  "生活-爱好/休闲": {
+    "parent": "生活",
+    "parent_en": "Life",
+    "label_en": "Hobbies/Leisure"
+  },
+  "生活-家居/花园": {
+    "parent": "生活",
+    "parent_en": "Life",
+    "label_en": "Home/Garden"
+  },
+  "情感-恋爱": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Romance"
+  },
+  "情感-亲情": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Family"
+  },
+  "情感-婚姻": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Marriage"
+  },
+  "情感-人际交往": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Interpersonal Emotions"
+  },
+  "情感-心灵鸡汤": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Motivational Phrases"
+  },
+  "情感-其他情感": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Other Emotions"
+  },
+  "情感-星座命理风水": {
+    "parent": "情感",
+    "parent_en": "Emotions",
+    "label_en": "Astrology/Feng Shui"
+  },
+  "就业与教育-招聘面试": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Job Interviews"
+  },
+  "就业与教育-职场生活": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Work Life"
+  },
+  "就业与教育-学前教育": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Early Childhood Education"
+  },
+  "就业与教育-基础教育": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Basic Education"
+  },
+  "就业与教育-高等教育": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Higher Education"
+  },
+  "就业与教育-留学": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Study Abroad"
+  },
+  "就业与教育-职业教育": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Vocational Education"
+  },
+  "就业与教育-公务员考试": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Civil Service Examination"
+  },
+  "就业与教育-教育资讯": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Educational Information"
+  },
+  "就业与教育-外语教育": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Foreign Language Education"
+  },
+  "就业与教育-课外培训": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Extracurricular Training"
+  },
+  "就业与教育-校园活动": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Campus Activities"
+  },
+  "就业与教育-教育理念": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Educational Philosophy"
+  },
+  "就业与教育-育儿": {
+    "parent": "就业与教育",
+    "parent_en": "Employment and Education",
+    "label_en": "Parenting"
+  },
+  "时政社会新闻-国际时政新闻": {
+    "parent": "时政社会新闻",
+    "parent_en": "Current Affairs and Social News",
+    "label_en": "International Political News"
+  },
+  "时政社会新闻-中国时政新闻": {
+    "parent": "时政社会新闻",
+    "parent_en": "Current Affairs and Social News",
+    "label_en": "Chinese Political News"
+  },
+  "时政社会新闻-社会新闻": {
+    "parent": "时政社会新闻",
+    "parent_en": "Current Affairs and Social News",
+    "label_en": "Social News"
+  },
+  "组织机构/人物-政府机构/社会组织(介绍/详细信息)": {
+    "parent": "组织机构/人物",
+    "parent_en": "Organizations/People",
+    "label_en": "Government Organizations/Social Organizations(Introduction/Details)"
+  },
+  "组织机构/人物-企业(介绍/详细信息)": {
+    "parent": "组织机构/人物",
+    "parent_en": "Organizations/People",
+    "label_en": "Enterprises(Introduction/Details)"
+  },
+  "组织机构/人物-人物(介绍/详细信息)": {
+    "parent": "组织机构/人物",
+    "parent_en": "Organizations/People",
+    "label_en": "People(Introduction/Details)"
+  },
+  "风俗与习惯-社会习俗/群体习惯": {
+    "parent": "风俗与习惯",
+    "parent_en": "Manners and customs",
+    "label_en": "Social customs/Group habits"
+  },
+  "风俗与习惯-符号": {
+    "parent": "风俗与习惯",
+    "parent_en": "Manners and customs",
+    "label_en": "Symbols"
+  },
+  "风俗与习惯-人造物品": {
+    "parent": "风俗与习惯",
+    "parent_en": "Manners and customs",
+    "label_en": "Creations"
+  },
+  "区域特性": {
+    "parent": "区域特性",
+    "parent_en": "Locale features"
+  },
+  "价值观": {
+    "parent": "价值观",
+    "parent_en": "Values, attitudes, beliefs"
+  },
+  "底层认知": {
+    "parent": "底层认知",
+    "parent_en": "Underlying assumptions"
+  },
+  "其他": {
+    "parent": "其他",
+    "parent_en": "Other"
+  }
+}
