@@ -146,7 +146,7 @@ class Synthesis:
             "references": [self.references[ref] for ref in reference_ids],
         }
 
-    def synthesize(self, plan):
+    def synthesize(self, plan, on_accept=None):
         existing_id, task = self.task(plan)
         material = {"task": task}
         if existing_id is not None:
@@ -160,6 +160,12 @@ class Synthesis:
             feedback = review(self.call("quality_controller", {"task": task, "example": draft}))
             if feedback["accepted"]:
                 identifier = existing_id or f"example-{self.next_example}"
+                if on_accept is not None:
+                    replacement = None
+                    if existing_id is not None:
+                        replacement = (draft if key == identifier else row["example"]
+                                       for key, row in self.examples.items())
+                    on_accept(draft, replacement)
                 self.examples[identifier] = {
                     "language": task["language"], "domain": task["domain"],
                     "objective": task["objective"], "example": draft,
@@ -175,7 +181,7 @@ class Synthesis:
             "objective": task["objective"], "verdict": feedback,
         }
 
-    def run(self, max_decisions):
+    def run(self, max_decisions, on_accept=None):
         for _ in range(max_decisions):
             if self.counts() == self.targets:
                 break
@@ -190,7 +196,7 @@ class Synthesis:
                 self.retained.add(identifier)
                 self.latest = {"action": action, "example_id": identifier}
             elif action in ("generate", "revise"):
-                self.synthesize(plan)
+                self.synthesize(plan, on_accept)
             else:
                 raise ValueError("Planner returned an unknown action.")
         return [row["example"] for row in self.examples.values()]

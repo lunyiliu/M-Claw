@@ -14,17 +14,44 @@ def jsonl(path):
         return [json.loads(line) for line in stream if line.strip()]
 
 
-def write_jsonl(path, examples):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as stream:
-        temp_path = Path(stream.name)
-        try:
-            for example in examples:
-                stream.write(json.dumps(example, ensure_ascii=False) + "\n")
-            stream.close()
-            temp_path.replace(path)
-        finally:
-            temp_path.unlink(missing_ok=True)
+class Output:
+    """Store accepted rows in an output file owned by this run."""
+
+    def __init__(self, path):
+        self.path = path
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self.path.open("xb"):
+            pass
+
+    def save(self, example, replacement=None):
+        if replacement is not None:
+            self.replace(replacement)
+            return
+        row = (json.dumps(example, ensure_ascii=False) + "\n").encode("utf-8")
+        with self.path.open("r+b", buffering=0) as stream:
+            end = stream.seek(0, os.SEEK_END)
+            try:
+                if stream.write(row) != len(row):
+                    raise OSError("Unable to write a complete output row.")
+                os.fsync(stream.fileno())
+            except (OSError, KeyboardInterrupt):
+                stream.truncate(end)
+                os.fsync(stream.fileno())
+                raise
+
+    def replace(self, examples):
+        # An accepted revision updates a row in place. Publish the new file all at once.
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=self.path.parent, delete=False) as stream:
+            temp_path = Path(stream.name)
+            try:
+                for example in examples:
+                    stream.write(json.dumps(example, ensure_ascii=False) + "\n")
+                stream.flush()
+                os.fsync(stream.fileno())
+                stream.close()
+                temp_path.replace(self.path)
+            finally:
+                temp_path.unlink(missing_ok=True)
 
 
 def role_settings(temperatures, token_limits):
@@ -49,12 +76,13 @@ def role_settings(temperatures, token_limits):
             settings[role] = (temperature, max_tokens)
     return settings
 
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     seed = parser.add_mutually_exclusive_group(required=True)
     seed.add_argument("--seed", help="A single seed instruction.")
     seed.add_argument("--seeds", type=Path, help="JSONL seed objects with an instruction field.")
-    parser.add_argument("--out", type=Path, required=True, help="Output JSONL path.")
+    parser.add_argument("--out", type=Path, required=True, help="New JSONL path for accepted examples.")
     parser.add_argument("--language", default="en", help="Target language code for a single-language run.")
     parser.add_argument("--count", type=int, default=1, help="Accepted record target for --language.")
     parser.add_argument("--targets", help='JSON language targets, for example {"es":2,"en":3}.')
@@ -74,6 +102,7 @@ def main():
     args = parser.parse_args()
     if not args.api_base or not args.model:
         parser.error("Set MCLAW_API_BASE and MCLAW_MODEL or provide --api-base and --model.")
+    output = None
     try:
         seeds = [{"instruction": args.seed}] if args.seed is not None else jsonl(args.seeds)
         if not seeds or any(not isinstance(item, dict) or not isinstance(item.get("instruction"), str)
@@ -99,10 +128,14 @@ def main():
         synthesis = Synthesis(
             client, seeds, targets, domains, references, args.revisions, args.planner_queries, settings,
         )
-        examples = synthesis.run(max_decisions)
-        write_jsonl(args.out, examples)
-    except (OSError, ValueError) as exc:
-        parser.exit(1, f"mclaw: {exc}\n")
+        output = Output(args.out)
+        examples = synthesis.run(max_decisions, on_accept=output.save)
+    except (OSError, ValueError, KeyboardInterrupt) as exc:
+        message = "Interrupted." if isinstance(exc, KeyboardInterrupt) else str(exc)
+        if output is not None:
+            message += (f" Preserved {len(synthesis.examples)} of {sum(targets.values())}"
+                        f" requested examples in {args.out}.")
+        parser.exit(130 if isinstance(exc, KeyboardInterrupt) else 1, f"mclaw: {message}\n")
     print(f"Wrote {len(examples)} of {sum(targets.values())} requested examples to {args.out}")
     return 0 if synthesis.counts() == targets else 2
 
