@@ -36,7 +36,19 @@ class ChatClient:
             content = choice["message"]["content"].strip()
             if content.startswith("```") and content.endswith("```"):
                 content = content.split("\n", 1)[1].rsplit("```", 1)[0]
-            result = json.loads(content)
+            try:
+                result = json.loads(content)
+            except json.JSONDecodeError:
+                if role != "planner" or choice.get("finish_reason") != "stop":
+                    raise
+                prefix, opening, payload = content.partition("{")
+                explanation, newline, indentation = prefix.rpartition("\n")
+                # The final object must start on its own line. Decode its entire suffix.
+                if (not opening or not newline or indentation.strip()
+                        or not any(char.isalpha() for char in explanation)
+                        or any(char in explanation for char in "[]}`")):
+                    raise
+                result = json.loads(opening + payload)
         except (KeyError, IndexError, TypeError, AttributeError, json.JSONDecodeError) as exc:
             raise ValueError(f"{role}: model did not return a JSON object.") from exc
         if not isinstance(result, dict):

@@ -58,10 +58,18 @@ The command requests one accepted English example through all four roles. Set
 many times the Optimizer can revise each candidate after its first review.
 `--max-decisions` bounds the number of Planner decisions. The command writes
 the accepted examples and returns exit code 2 if it ends below the requested
-targets.
+targets. Each accepted example is saved as the run progresses. Choose a new
+output path for each run. Transient model request failures are retried up to
+three times, and any accepted examples remain available if the run stops.
 
-To supply multiple seeds, pass `--seeds seeds.jsonl` with an `instruction`
-string on each line. Seed records may also include `input` or `response`.
+To run with the included [example seed pool](examples/seeds.jsonl), use:
+
+```bash
+python -m mclaw --seeds examples/seeds.jsonl --out output/examples.jsonl
+```
+
+To supply your own seeds, pass a JSONL file with an `instruction` string on
+each line. Seed records may also include `input` or `response`.
 The Planner uses the included [domain hierarchy](mclaw/taxonomy.json) to track
 coverage across 38 broad domains and 235 labels. The approach to multilingual
 domain tagging is described in [*Beyond Scores and Rankings*](https://arxiv.org/abs/2611.40346v1).
