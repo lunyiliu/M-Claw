@@ -1,0 +1,36 @@
+{"instruction": "Turn a list of bus departures and an arrival deadline into a feasible travel plan."}
+{"instruction": "Use an inventory ledger to identify which items need reordering."}
+{"instruction": "Convert a word-initial spelling task into one that works in the target language."}
+{"instruction": "Draft a polite reminder about missing materials for a community meeting."}
+{"instruction": "Explain a shadow-length observation using the position of the sun."}
+{"instruction": "Split a utility bill fairly using metered consumption and a fixed charge."}
+{"instruction": "Summarize an interview in three points while preserving the speaker's uncertainty."}
+{"instruction": "Compare two appliance labels using annual energy consumption and purchase price."}
+{"instruction": "Explain a museum etiquette rule using a provided visitor policy."}
+{"instruction": "Select the right salutation based on the recipient and a supplied correspondence guide."}
+{"instruction": "Determine the earliest feasible pickup slot from train and opening hours."}
+{"instruction": "Revise a library announcement so readers can distinguish borrowing from renewal."}
+{"instruction": "Explain how different map scales affect distance measurements."}
+{"instruction": "Create an accessible text description of a simple floor plan."}
+{"instruction": "Infer which planting schedule fits weather observations provided in a table."}
+{"instruction": "Compare two craft dye recipes while keeping units consistent."}
+{"instruction": "Extract the dates and speakers from a bilingual event flyer."}
+{"instruction": "Identify a misleading comparison in a product review."}
+{"instruction": "Give feedback on a pupil's incorrect explanation of equivalent fractions."}
+{"instruction": "Write a brief and a detailed version of the same lost-property notice."}
+{"instruction": "Choose a travel pass for a stated number of trips and explain the break-even point."}
+{"instruction": "Reorder a sequence of steps for repairing a misaligned book cover."}
+{"instruction": "Compare two sets of rainfall measurements without confusing totals with averages."}
+{"instruction": "Correct an ambiguous pronoun in a short news report."}
+{"instruction": "Identify the rule behind an alphabetization example in the target language."}
+{"instruction": "Explain a gift-giving constraint from an explicitly supplied host's invitation."}
+{"instruction": "Compose clear instructions for sharing a playground between two age groups."}
+{"instruction": "Turn a committee decision into a public notice with one explicit exception."}
+{"instruction": "Plan a grocery order for a recipe after adjusting quantities for guest count."}
+{"instruction": "Compare the evidence in two descriptions of a historical object."}
+{"instruction": "Classify a set of park observations by habitat and give the reason for one decision."}
+{"instruction": "Calculate the end date for a loan using a specified counting convention."}
+{"instruction": "Recover a timetable conflict from a short conversation between two colleagues."}
+{"instruction": "Adapt an exhibit label for a young audience without changing its factual claims."}
+{"instruction": "Check whether a venue's advertised accessible route meets a visitor's stated constraints."}
+{"instruction": "Write an explanation of why two perfectly accurate clocks in different time zones disagree."}

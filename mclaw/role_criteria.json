@@ -1,0 +1,56 @@
+{
+  "planner": {
+    "coverage": "Use the domain hierarchy, language targets, counts and related examples to identify what the dataset already teaches and where a new task would help. A label absent from a language’s counts has zero accepted examples in that language.",
+    "domain_boundaries": "Copy an exact taxonomy key into domain. If a taxonomy entry supplies labeled_examples, use them to interpret domain boundaries.",
+    "language_and_culture": "Choose the output language for the intended audience. For cultural tasks, specify the subject community and consult suitable supplied references.",
+    "review_and_revision": "Use the previous review to plan the next task. Retain a useful accepted example or request a revision of an accepted example while preserving its language and purpose."
+  },
+  "generalizer": {
+    "objective_and_domain": "Add constraints, detail, reasoning steps or a new setting when they help teach the objective. If the seed covers a different domain, adapt it so the resulting task and answer genuinely teach the assigned objective in the assigned domain.",
+    "language_and_register": "Use task.language for the framing and the answer's ordinary explanation. Preserve source quotations, code and any other language material required by the task. Choose a register appropriate to the audience.",
+    "subject_culture": "Keep the subject community in task.subject_culture and any setting specified in the objective. Ground claims about that community in task.references or in material supplied by the seed. Preserve the people, places and conditions stated in those materials. If the materials lack support for a specific local claim, omit the claim.",
+    "evidence": "State applicable dates, regions and conditions when they affect a claim or answer. Ground factual claims in evidence appropriate to the topic. Qualify or omit claims the available evidence cannot support.",
+    "complete_training_fields": "Supply everything needed to solve the task. Use an empty string for \"input\" when the instruction needs no supporting material. Keep the training fields free of revision notes."
+  },
+  "optimizer": {
+    "content": [
+      "context",
+      "feasibility",
+      "naturalness of the request",
+      "richness",
+      "readability",
+      "relevance",
+      "timeliness",
+      "completeness",
+      "correctness",
+      "safety"
+    ],
+    "translation": [
+      "fluency",
+      "style",
+      "spelling",
+      "grammar",
+      "omissions",
+      "mistranslations"
+    ],
+    "localization": [
+      "cultural practices",
+      "regional terminology",
+      "historical or religious perspectives",
+      "local expressions"
+    ]
+  },
+  "quality_controller": {
+    "general": {
+      "correctness": "Check each factual claim, conclusion, reasoning step and term. Verify that relevant conditions and relationships are stated accurately.",
+      "feasibility": "Check that the task can be completed with the information and materials provided and that any instructions are concrete and executable.",
+      "completeness": "Check that the answer satisfies the explicit constraints and addresses every required part.",
+      "readability": "Check that the language is natural and clear to a fluent reader of the intended language. Accept established loanwords and idiomatic code-switching."
+    },
+    "multilingual": {
+      "mt_clean": "Check for mistranslations, calques, garbled syntax and unintended third-language text. Accept established loanwords, idiomatic code-switching, and any quotations, code and multilingual material the task requires.",
+      "localized": "Check that cultural and regional details such as institutions, laws, currency and terminology fit the stated setting. Use the task's subject culture to assess facts and the target language to assess wording for the audience.",
+      "not_english_centric": "Check that examples, assumptions and defaults suit the audience and task. Accept English terms and concepts from other cultures when the task calls for them."
+    }
+  }
+}
